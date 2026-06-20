@@ -1,0 +1,3 @@
+test_gemini.py
+.streamlit/secrets.toml
+*.pkl
